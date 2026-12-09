@@ -147,6 +147,8 @@ AI tools for developers that help discover, compare, and adopt AI-powered soluti
 - [GitHub Spark](https://github.com/features/spark) - Infrastructure for developing and deploying AI applications using hosted LLMs and GitHub's ecosystem, including model experimentation, prompt chaining, and auto-generated scaffolds. Streamlines full-cycle dev from spec to production with native Codespaces/Actions integration. Suited for teams building agentic apps, bridging Replit AI and Cursor for GitHub-centric scalability. ([Read more](/details/github-spark.md)) `App Generation` `Model Hosting` `Cicd Integration` `Open Source`
 - [Pieces](https://pieces.app) - OS-level AI memory capturing code, docs, chats across apps for instant recall and LLM context. Forms long-term memories with MCP integration for agents like Copilot, Cursor. Private by design, enhances workflow without interruption. ([Read more](/details/pieces.md)) `Memory` `Context Capture` `Mcp`
 - [PoorCoder](https://github.com/vgrichina/poorcoder) - Collection of LLM-powered Unix CLI tools for code explanation, generation, and review, supporting Claude/Grok/OpenAI via simple pipes. Modular scripts for bash workflows without IDEs. Lightweight Aider alternative for terminal hackers. ([Read more](/details/poorcoder.md)) `CLI` `Scripts` `LLM Agnostic` `Open Source`
+- [ProPR](https://propr.dev/) - Self-hosted coding-agent orchestration that runs GitHub issues in parallel, isolates each task in a Docker container and Git worktree, and opens pull requests for review.
+
 
 ## Code Generation
 
