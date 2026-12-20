@@ -100,6 +100,7 @@ AI tools for developers that help discover, compare, and adopt AI-powered soluti
 
 ## Ai Coding Assistants
 
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [TraceRoot AI](https://github.com/traceroot-ai/traceroot) - AI agents that automatically fix production bugs in code. ([Read more](/details/traceroot-ai.md)) `Bug Fixing` `Agents` `Production`
 - [unpkg.ai](https://unpkg.ai) - Service generating ESM JavaScript modules from natural language descriptions. ([Read more](/details/unpkgai.md)) `Javascript` `Esm` `Natural Language`
 - [Vibe Compiler](https://github.com/Strawberry-Computer/vibe-compiler) - Self-compiling tool that converts markdown prompt stacks into code and tests using LLMs. ([Read more](/details/vibe-compiler.md)) `Code Generation` `Testing` `Markdown`
